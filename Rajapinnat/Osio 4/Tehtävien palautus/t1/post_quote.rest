@@ -1,0 +1,7 @@
+POST http://localhost:3001/api/quotes/submit
+Content-Type: application/json
+
+{
+  "author": "New Author",
+  "quote": "This is a new quote."
+}

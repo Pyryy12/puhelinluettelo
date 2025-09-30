@@ -1,0 +1,17 @@
+{
+  "name": "puhelinluettelo",
+  "version": "1.0.0",
+  "description": "Voit tehdä oman repositoryn Full Stack Open tehtäviä varten, jos haluat suorittaa sen joskus loppuun ja saada Helsingin yliopistolta todistuksen.\r Tässä tapauksessa palauta linkki repositoryyn, jossa tehtävät on, tehtävän palautukset kansioon.\r Lisää linkin lisäksi suoritettujen tehtävien numerot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Pyry Junnila",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "morgan": "^1.10.1"
+  }
+}
